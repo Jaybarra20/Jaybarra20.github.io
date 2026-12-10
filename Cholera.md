@@ -1,4 +1,4 @@
-
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](Cholera.html) | [Trees](Trees.html) | [Covid 19](Covid19.html) | [Redlining](Redlining.html)
 # Cholera Deaths – London, August 1854
 
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](cholera.html) | [Project 2](project2.html) | [Project 3](project3.html) | [Project 4](project4.html)
