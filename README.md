@@ -1,3 +1,4 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](Cholera.html) | [Trees](Trees.html) | [Covid 19](Covid19.html) | [Redlining](Redlining.html)
 # Joey Ybarra
 I am currently in the Bachelors program for Emergency Management. I hope to use the knowledge I gain from this class to help my in my career when I need to create maps for emegencies. 
 ---
