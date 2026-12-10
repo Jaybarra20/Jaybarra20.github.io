@@ -8,4 +8,4 @@ I'm taking this program to further my education in hopes of becoming the Supervi
 
 I would like to stay in an EMS role like I'm in now because I love teaching and helping new EMT's and Paramedics. I also would consider moving into a role with an Emergency Manager position. 
 
-Joseph.Ybarra@fire.ca.gov
+Jaybarra20@gmail.com  
