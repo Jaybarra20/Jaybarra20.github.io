@@ -6,7 +6,7 @@
 **Tools Used:** ARC GIS PRO  
 **Date Completed:** October 18, 2026.
 
-![Map showing cholera deaths in London in August 1854, water pump locations, and the historic John Snow map.](cholera-map.png)
+![Map showing cholera deaths in London in August 1854, water pump locations, and the historic John Snow map.](cholera.png)
 
 ## The Question
 
