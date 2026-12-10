@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](Cholera.html) | [Shrimp](Shrimp.html) | [Covid 19](Covid19.html) | [Redlining](Redlining.html)
 
- ## Covid 19 Rate in New York City
+Covid 19 Rate in New York City
 
 This Map shows the rates of Covid 19 cases across New York City<img width="3300" height="2550" alt="COvidNY" src="https://github.com/user-attachments/assets/c66b12e8-6ae2-434c-9e82-e0de738fd646" />
 live as of October 2026: 
