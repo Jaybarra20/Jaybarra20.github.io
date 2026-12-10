@@ -13,3 +13,8 @@ The grades used were associated with redlining in Atlanta during the 1930's.
  I chose to use multiple colors to be able to distinguish different neighborhoods based on their grade.
  
 This map shows historical data but does not include how the grades were established.
+
+---
+## Data sources
+Home Owners' Loan Corporation (HOLC). (1930s). Historical neighborhood redlining grades for Atlanta, Georgia. Data accessed through the University of Richmond's Mapping Inequality project. https://dsl.richmond.edu/panorama/redlining/
+
