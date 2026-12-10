@@ -85,7 +85,3 @@ Overall, this project showed me how GIS can help cities make better decisions ab
 ## Back to All Projects
 
 [Return to the Portfolio Homepage](index.html)
-
-
-
-Important details from your lab
