@@ -1,6 +1,5 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](Cholera.html) | [Trees](Trees.html) | [Covid 19](Covid19.html) | [Redlining](Redlining.html)
 # Urban Tree Suitability – Vancouver, Canada
-
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Cholera](cholera.html) | [Urban Tree Suitability](urban-tree-suitability.html) | [Project 3](project3.html) | [Project 4](project4.html)
 
 ## Map: Urban Tree Suitability – Japantown
 
