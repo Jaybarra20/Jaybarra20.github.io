@@ -14,3 +14,10 @@ I used ArcGISPro to create the map showing the rates of Covid across New York. I
 I chose a color palate of red and yellow. Red would show the higher rates of Covid and yellow would show the lower cases. 
 
 This map doesn't show many times individuals were infected with covid or if they counted more than once for the data.
+
+---
+## Data sources
+New York City Department of Health and Mental Hygiene. (2020). COVID-19 case data by ZIP code. NYC Health. https://www.nyc.gov/site/doh/covid/covid-19-data-archive.page
+
+
+
