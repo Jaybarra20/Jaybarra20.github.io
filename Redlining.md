@@ -20,3 +20,5 @@ This map shows historical data but does not include how the grades were establis
 ## Data sources
 Home Owners' Loan Corporation (HOLC). (1930s). Historical neighborhood redlining grades for Atlanta, Georgia. Data accessed through the University of Richmond's Mapping Inequality project. https://dsl.richmond.edu/panorama/redlining/
 
+[Back to all projects](index.html)
+
