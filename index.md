@@ -3,6 +3,7 @@
 ---
 
 # Joseph Ybarra
+
 I am currently a Senior EMS Coordinator for Riverside County Fire Department in the EMS Bureau and I am currently working towards acheving my Bachelor Degree in Emergency Management.
 ---
 ## Projects
@@ -18,7 +19,7 @@ This map shows redlining maps that were used to grade neighbors back in the earl
 
 ---
 
-[More about me](about.html) | [Resume](resume.html) |
+[More about me](About.html) | [Resume](Resume.html) |
 [Email](Jaybarra20@gmail.com)
 
 [Back to all projects](index.html)
