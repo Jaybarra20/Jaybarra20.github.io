@@ -50,3 +50,5 @@ Paramedic – January 2013 – May 2025
 •	Utilize critical thinking skills to assess and evaluate patients with a variety of medical and traumatic conditions
 
 •	Collaborate with fire department staff and emergency room staff to ensure excellent patient care
+
+[Back to all projects](index.html)
