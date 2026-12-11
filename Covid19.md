@@ -19,5 +19,6 @@ This map doesn't show many times individuals were infected with covid or if they
 ## Data sources
 New York City Department of Health and Mental Hygiene. (2020). COVID-19 case data by ZIP code. NYC Health. https://www.nyc.gov/site/doh/covid/covid-19-data-archive.page
 
+[Back to all projects](index.html)
 
 
