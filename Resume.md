@@ -2,6 +2,9 @@
 
 ---
 
+[Download as PDF]([Ybarra_Resume.pdf](https://github.com/user-attachments/files/36195582/Ybarra_Resume.pdf)
+)
+
 JOSEPH YBARRA
 
 Jaybarra20@gmail.com
